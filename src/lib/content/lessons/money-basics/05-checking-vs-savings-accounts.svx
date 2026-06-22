@@ -1,0 +1,75 @@
+---
+title: "Checking vs. Savings Accounts"
+description: "Two accounts, two jobs. Here's why you need a daily-use checking account and an interest-earning savings account working together."
+estimatedMinutes: 6
+track: "money-basics"
+order: 5
+tags: ["money-basics", "banking", "beginner"]
+glossaryTerms: ["APY", "FDIC", "Overdraft Fee", "Liquidity"]
+---
+
+<script>
+  import TryItYourself from '$lib/components/lesson/TryItYourself.svelte';
+  import KeyTakeaways from '$lib/components/lesson/KeyTakeaways.svelte';
+  import QuickQuiz from '$lib/components/lesson/QuickQuiz.svelte';
+  import CompoundInterestCalc from '$lib/components/calculators/CompoundInterestCalc.svelte';
+</script>
+
+You probably opened a bank account because someone told you to, not because anyone explained the difference between the two boxes your money can sit in. Most banks hand you a checking account and a savings account on day one, then leave you to figure out what each one is actually for.
+
+It turns out they're built for two completely different jobs. Using the wrong one for the wrong job quietly costs you money — sometimes in fees, more often in interest you never earned.
+
+## The Big Idea
+
+A checking account is for money that's moving — the cash you spend, swipe, and pay bills with. A savings account is for money that's waiting — money you don't want to touch, parked somewhere it can earn interest. You want both, because money that's moving and money that's waiting need very different homes.
+
+## Checking: The Money That Moves
+
+Your checking account is your day-to-day hub. Your paycheck lands here, your debit card pulls from here, and your rent and subscriptions get paid from here. It's built for constant, easy access — unlimited transactions, instant transfers, a debit card, and bill pay.
+
+The trade-off is that checking accounts pay you almost nothing. Most pay around 0.01% interest, which means $5,000 sitting in checking for a full year earns you about 50 cents. Checking isn't where money grows. It's where money passes through.
+
+One thing to watch here: the overdraft fee. If you spend more than your balance, many banks charge you around $35 for the privilege. You can usually shut this off in your account settings, and keeping a small buffer — say $100 — helps you avoid it entirely.
+
+## Savings: The Money That Waits
+
+Your savings account is where money goes to sit still and grow. This is your emergency fund, your "new laptop in six months" money, your "first apartment deposit" money. You're not spending from it day to day, so it doesn't need a debit card — it needs to earn.
+
+The key number here is APY, or Annual Percentage Yield: the real yearly return after interest compounds on itself. A traditional savings account at a big bank often pays around 0.01% APY — basically nothing. A high-yield savings account, usually at an online bank, recently pays in the range of 4% to 5% APY.
+
+That gap is enormous. Park $5,000 in a 0.01% account for a year and you earn about 50 cents. Park the same $5,000 at 4% and you earn around $200. Same money, same safety, just a smarter box.
+
+<TryItYourself>
+  <CompoundInterestCalc initialPrincipal={2000} initialMonthly={150} initialRate={4} initialYears={5} />
+</TryItYourself>
+
+Try it: $2,000 to start, $150 a month, at a 4% savings rate over 5 years. Watch how the balance climbs past what you actually deposited. Now drop the rate to 0.01% — the kind a traditional savings account pays — and see how much growth disappears. That difference is the cost of leaving savings in the wrong account.
+
+## Why You Need Both
+
+It's tempting to think you should just pick one. But the two accounts protect you in different ways, and they work best as a team.
+
+Keeping everything in checking means your money earns nothing and sits within easy reach of impulse spending. Keeping everything in savings means you're constantly transferring money out just to pay normal bills, and some savings accounts limit how often you can withdraw.
+
+The simple setup that works: run your spending through checking, and keep your emergency fund and goals in a high-yield savings account. Both are protected by FDIC insurance, which covers your deposits up to $250,000 per bank if the bank ever fails. You get liquidity — quick access to cash — where you need it, and growth where you don't.
+
+You don't need a complicated system. You need two accounts, each doing the one job it's good at.
+
+<KeyTakeaways points={[
+  "Checking is for money that moves — spending, bills, daily access — and pays almost no interest",
+  "Savings is for money that waits — emergency funds and goals — and should earn a real APY",
+  "A high-yield savings account can pay 4–5% APY versus about 0.01% at a traditional bank",
+  "Watch for overdraft fees on checking; turn off overdraft coverage or keep a small buffer",
+  "Use both: spend from checking, grow your savings, and let FDIC insurance protect both"
+]} />
+
+<QuickQuiz
+  question="You've saved $5,000 for an emergency fund you won't touch for a while. Where should it live?"
+  options={[
+    { text: "In your checking account, so it's always one swipe away", correct: false },
+    { text: "In a high-yield savings account earning around 4–5% APY", correct: true },
+    { text: "Split evenly between checking and savings to be safe", correct: false },
+    { text: "It doesn't matter — both accounts pay the same interest", correct: false }
+  ]}
+  explanation="Money you won't spend day to day belongs in savings, where it earns interest. A high-yield savings account paying ~4–5% APY could earn around $200 a year on $5,000, while checking would earn about 50 cents. Both are FDIC insured, so you give up nothing in safety by choosing the account that actually grows your money."
+/>
