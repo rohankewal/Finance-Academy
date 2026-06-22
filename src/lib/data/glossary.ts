@@ -126,6 +126,11 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
 		definition: 'The interest rate the Federal Reserve sets for banks to lend to each other overnight. It ripples through the economy — affecting mortgage rates, credit cards, and savings account yields.',
 	},
 	{
+		term: 'FDIC',
+		definition: 'The Federal Deposit Insurance Corporation. A US government agency that insures bank deposits up to $250,000 per depositor, per bank. If an FDIC-insured bank fails, your money is protected up to that limit.',
+		learnMoreHref: '/learn/money-basics/checking-vs-savings-accounts',
+	},
+	{
 		term: '401(k)',
 		definition: 'An employer-sponsored retirement account. Contributions reduce your taxable income today. Many employers match contributions — that\'s free money you should never leave on the table.',
 	},
@@ -192,6 +197,11 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
 	{
 		term: 'Opportunity Cost',
 		definition: 'The value of the next-best option you give up when making a choice. Spending $200/month on subscriptions you don\'t use has an opportunity cost of ~$500,000 over 40 years if invested at 8%.',
+	},
+	{
+		term: 'Overdraft Fee',
+		definition: 'A charge (often around $35) your bank applies when you spend more than your checking account balance. You can usually avoid it by turning off overdraft coverage or keeping a small buffer in your account.',
+		learnMoreHref: '/learn/money-basics/checking-vs-savings-accounts',
 	},
 	// P
 	{

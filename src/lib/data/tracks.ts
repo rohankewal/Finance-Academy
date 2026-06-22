@@ -46,6 +46,12 @@ export const TRACKS: Track[] = [
 				description: 'Demystify the three-digit number that affects your rent, car loan, and more — and learn how to improve it.',
 				estimatedMinutes: 8,
 			},
+			{
+				slug: 'checking-vs-savings-accounts',
+				title: 'Checking vs. Savings Accounts',
+				description: 'Why you need both a daily-use checking account and an interest-earning savings account — and how each is built for a different job.',
+				estimatedMinutes: 6,
+			},
 		],
 	},
 	{
